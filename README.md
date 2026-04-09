@@ -6,8 +6,6 @@
 
 ---
 
----
-
 ### 🚀 Beyond Code
 
 > I don’t just deploy systems — I compose digital symphonies. Every script, every trigger, every bit of automation dances to precision.
@@ -41,10 +39,5 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Paresh-Maheshwari&theme=matrix&no-frame=true&margin-w=10" />
-</p>
-
----
 
 <p align="center"><i>This isn’t just a profile — it’s a state of mind. Welcome to the system behind the system.</i></p>
